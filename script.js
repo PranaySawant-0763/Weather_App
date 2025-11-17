@@ -30,17 +30,16 @@ function showWeather(data) {
     document.getElementById("errorMsg").classList.add("hidden");
 
     document.getElementById("cityName").innerText = data.name;
-    document.getElementById("temperature").innerText =
-        `Temperature: ${data.main.temp}°C`;
-    document.getElementById("humidity").innerText =
-        `Humidity: ${data.main.humidity}%`;
-    document.getElementById("wind").innerText =
-        `Wind Speed: ${data.wind.speed} m/s`;
+
+    document.getElementById("temperature").innerText = `Temperature: ${data.main.temp}°C`;
+
+    document.getElementById("humidity").innerText =`Humidity: ${data.main.humidity}%`;
+
+    document.getElementById("wind").innerText = `Wind Speed: ${data.wind.speed} m/s`;
 
     // OpenWeatherMap icon
     const iconCode = data.weather[0].icon;
-    document.getElementById("weatherIcon").src =
-        `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
+    document.getElementById("weatherIcon").src = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 
     document.getElementById("weatherResult").classList.remove("hidden");
 }
